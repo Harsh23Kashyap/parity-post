@@ -1,0 +1,77 @@
+{
+  "searched_memberships": 7545,
+  "found": {
+    "n": 9,
+    "source": "101000010",
+    "other_parent": "000010100",
+    "received": "0000010",
+    "adaptive": {
+      "initial_candidates": 46,
+      "steps": [
+        {
+          "field": "f0",
+          "value": 12,
+          "payload_bits": 5,
+          "remaining": 6,
+          "examples": [
+            "000010100",
+            "000010101",
+            "000100010",
+            "000100110",
+            "001100010",
+            "101000010"
+          ]
+        },
+        {
+          "field": "h0",
+          "value": 2,
+          "payload_bits": 2,
+          "remaining": 5,
+          "examples": [
+            "000010100",
+            "000100010",
+            "000100110",
+            "001100010",
+            "101000010"
+          ]
+        },
+        {
+          "field": "f1",
+          "value": 43,
+          "payload_bits": 7,
+          "remaining": 2,
+          "examples": [
+            "000010100",
+            "101000010"
+          ]
+        },
+        {
+          "field": "h1",
+          "value": 13,
+          "payload_bits": 5,
+          "remaining": 2,
+          "examples": [
+            "000010100",
+            "101000010"
+          ]
+        },
+        {
+          "field": "f2",
+          "value": 219,
+          "payload_bits": 10,
+          "remaining": 1,
+          "examples": [
+            "101000010"
+          ]
+        }
+      ],
+      "decoded": "101000010",
+      "total_bits": 34,
+      "rounds": 5
+    },
+    "baseline_bits": 30,
+    "scope": "Posthoc exhaustive binary search,not in96-case primary sample; first counterexample through increasingn lexicographicX."
+  },
+  "max_n": 9,
+  "posthoc": true
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "lengths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "source_deletion_pairs": 11256,
+  "distinct_received_strings": 126,
+  "candidate_memberships": 3834,
+  "scope": "All binary strings and all two-deletion pairs through length8; not a proof for arbitrary lengths."
+}

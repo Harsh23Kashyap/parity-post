@@ -1,0 +1,23 @@
+# Prospective protocol — Parity Post
+
+Freeze before any collection/scoring. A short-block two-deletion recovery and communication-round extension related to Ni/Tauz/Gabrys/Dolecek2025. No full protocol/50kbitreplication/newcode claim.
+
+## Inputs
+96cases:fourlengths32,64,96,128 ×threesourcefamilies(text,uniform,run-pattern) ×eightseeds0..7. TextsourceProjectGutenbergAliceebook11 rawUTF8bytes;32blocks fixed in data/text-blocks.json,offset8000+256seed,lengthn/8. No sourcequalityfilter. Uniformbits derivedSHA256 of string 'uniform:n:seed',MSBfirst;takefirstnbits. Runpatternbit i is floor(i/(seed+1))mod2. Generate two distinctdeletedindices by SHA256 of 'delete:family:n:seed:counter',integerfirst8bytesmodn until2distinct;sort. Exactlytwo deletions inallcases. Conditionsareauthored;onlyuniformfamilymatchesi.i.dsourceflavor,notchannelrandomrate. Publictextchunks are notindependentdocuments. No statisticalpopulationinference/CI.
+
+## Arms
+Bothpartiesknoworiginaln andreceivedn-2;framing/sharedlengthcost excluded BOTH andnotcountedassentpayload. ComputeEq3parityfieldssizesceil(log2(modulus));fieldnamesf0,h0,f1,h1,f2,fixedorder. Candidateenumerationinsertstwoarbitrarybits inallpossiblepositionsanddeduplicatesstrings. Alice computesfieldvaluesfromX;Bobfilters candidateparentstringsusingreceivedfieldsandstopsONLYwhenexactlyonecandidate remains. NoY-dependentchoiceofnextfield,nooracleindexuse.
+
+Control:sendentire5fieldvectoronceplusonebitACK;bits=sumwidths+1,rounds1.
+Candidate:sendfieldsfixedorderf0,h0,f1,h1,f2untilunique;onebitcontinue/ACKaftereachfield;bits=sumtransmittedwidths+fields,rounds=fields. Ifalreadyuniquebeforeparitysend,nooptimization:stillf0sent. No tunedprefixorcode. Candidate cancostupto4additionalbitsifallfieldsneeded;retainlosses.
+
+Primary:nettotalbitscontrol−candidate, mean andall96wins/ties/losses;alsofamilyandlengthbreakdowns. Secondary:exactrecoverycountbotharms,remainingcandidatecountsaftereachsentfield,rounds,finitewirecostbyfield,distribution. Saveallactualbitstrings,inputhashes,fullcandidatecount,receivedparities,survivingcandidateexamples,max8perstep sortedlexicographically,anddecodedstring. ValidationtruthX anddeletionpositions maybesavedpublic asfixturetruth,neverused indecoderfilter.
+
+## Applicationlatency
+Modelonly,notmeasurednetwork:seconds=totalbits/R+rounds*RTT. PresetsR1e3,1e5,1e7bits/s;RTT0,.001,.05,.2sec. ExcludesCPU/serialization/packetheaders;UI mustlabelthoseomissions. Exactbreak-evenRTT=(controlbits−candidatebits)/(R*(candidaterounds−1))whenrounds>1. Displaynegative orzeroimprovementhonestly,notclampawaylosses.
+
+## Validation
+Before96casecollection, exhaustiveallbinarystringslength3..8 andallpairsofdeletedindices. Independentoracleenumeratesall2^nparentsandchecksYsubsequence;confirmcandidateenumerationequalsoracle,paritysignaturescomputedindependentlymatch,fullvectoruniquelydecodestruth,adaptivefieldsandfeedbackcountsconsistent. Freezeimplementationbeforeoutcomes. Independentpostcollectioncheckerrecomputesallsyndromes/counts/decodes/bitaccountingfromY andsavedfields,doesnotimportcollector. FreshrepeatJSONmustbyteequal(noelapsedtimefields). CloudfreshrepeatexactJSONandindependentchecker;preservefirstfailures/amendments. Realruntimewalltimeonlyprivateoperationalreceipt,notclaimedproductionlatency.
+
+## Limits
+Exactlytwo deletions,knownn,correctsegmentboundaries,noiselessparitycommunication. Noinsertions/substitutionrepair/falsepivotmatching/linear-timedecoder/safety guarantee. Existingparitiescredited;prefixstoppingisordinarylistdecoding,notnewinformation-theoreticcode. Proposedlargerblockandrealnetworkrunsremainunrun.

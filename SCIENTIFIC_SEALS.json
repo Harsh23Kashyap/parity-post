@@ -1,0 +1,12 @@
+{
+  "PROTOCOL.md": "4a0c8439a57127dc48d217ba78f104a830a17ab15ac3babd37b98eec68e3c44a",
+  "code.py": "79b687ab0f29024f963982fae851597143234b4f3197b6889de2543209c01372",
+  "study.py": "6dd1b4965fa8cb31d7eff63816639fd61dcbd675df697d21cb81925b6e6299b3",
+  "preflight.py": "f54b1073b4a21d39f56a0b477a00e0a0cc104fadf687b065d92708dfd640add3",
+  "check.py": "7f09e32e5782a423f1f717e4763a28060b9ebf0296b386b0f2ea2a9a3be06e19",
+  "check_counterexample.py": "8abf6260e134621f7bdd5034f2c4f4311f9ca8b5f825dfec363562b4fb1e9d5a",
+  "data/text-blocks.json": "70d43a2cb173dcb07a938a9c1a8cae0bd8801af95b19ec9132d8a0cd664c7fe8",
+  "results/cases.json": "6936586de436904594357659f450a3cb38de46c1623ffa1ece4f2f0fe74341d6",
+  "results/summary.json": "7b91872eb59e46ad5f5e03d7f997653bf62fe125eece2defbacff6a5d10f2b95",
+  "POSTHOC_COUNTEREXAMPLE.json": "e4cb74b5a9a0cd864a1d30f5511750f0f504084ef8b136b49b880429acc7db69"
+}

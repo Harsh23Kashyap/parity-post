@@ -1,0 +1,236 @@
+{
+  "source": "Project Gutenberg ebook11,Alice in Wonderland,LewisCarroll",
+  "acquisition": {
+    "path": "alice.txt",
+    "url": "https://www.gutenberg.org/ebooks/11.txt.utf-8",
+    "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "bytes": 174311
+  },
+  "selection": "32/64/96/128bits;offset8000+256*seed,seed0..7;rawUTF8bytesMSBfirst",
+  "blocks": [
+    {
+      "n": 32,
+      "seed": 0,
+      "byte_offset": 8000,
+      "hex": "616d6520",
+      "sha256": "7a57eefb9dffb791dbff5ffb8101cb5a991b2fa11a4af6eee5b427dbd7780e01"
+    },
+    {
+      "n": 32,
+      "seed": 1,
+      "byte_offset": 8256,
+      "hex": "73616765",
+      "sha256": "7e5d4325a44714fc86a9b6989e41e966a7297bfe7e913c15fb9ab19588e33d61"
+    },
+    {
+      "n": 32,
+      "seed": 2,
+      "byte_offset": 8512,
+      "hex": "6520636f",
+      "sha256": "3b24381c285aff238c1131cda8e14dd6358db96a9a543a4880c4f7c07fc646a4"
+    },
+    {
+      "n": 32,
+      "seed": 3,
+      "byte_offset": 8768,
+      "hex": "686f7720",
+      "sha256": "b34a4b5a3c9245ec48f89691cceabc5bab9adc6829fecb44dc32c17727981b81"
+    },
+    {
+      "n": 32,
+      "seed": 4,
+      "byte_offset": 9024,
+      "hex": "2c206861",
+      "sha256": "b23bde637a15d7d4b20f4246058500ce0498943477c563c743e0119d322b4c5c"
+    },
+    {
+      "n": 32,
+      "seed": 5,
+      "byte_offset": 9280,
+      "hex": "61732061",
+      "sha256": "efc14e9de3b95c6110368f36a13d2cf30dc768bfb98cd9a793a3d656a4defdd2"
+    },
+    {
+      "n": 32,
+      "seed": 6,
+      "byte_offset": 9536,
+      "hex": "65652077",
+      "sha256": "2514ca4ac129451d2de95a948f549a4aa6fe720d9479cede0772faaf0eacf707"
+    },
+    {
+      "n": 32,
+      "seed": 7,
+      "byte_offset": 9792,
+      "hex": "656e6473",
+      "sha256": "b7a7513cd632f8a3c939c21d6bc4e184f0f00c92cebaec79572d6b8085d6c98b"
+    },
+    {
+      "n": 64,
+      "seed": 0,
+      "byte_offset": 8000,
+      "hex": "616d652075706f6e",
+      "sha256": "9f7f244f798fc96faf8b4b71b02fec8ce2870304ec09ffc2ba417dc07f013072"
+    },
+    {
+      "n": 64,
+      "seed": 1,
+      "byte_offset": 8256,
+      "hex": "736167652c206e6f",
+      "sha256": "47ffa0d6062aabe2c79d146e88d4a15de1c481948d132dab4639b215119c419d"
+    },
+    {
+      "n": 64,
+      "seed": 2,
+      "byte_offset": 8512,
+      "hex": "6520636f756c6420",
+      "sha256": "1add4ce5fd9e6b8b5143fab469329501275eed2509c9011ab794e2bb9922b5ae"
+    },
+    {
+      "n": 64,
+      "seed": 3,
+      "byte_offset": 8768,
+      "hex": "686f7720746f2062",
+      "sha256": "7d9879ca88013ec686c2d824456f760f8e1b3df76e3baf92131afbdbf0581d58"
+    },
+    {
+      "n": 64,
+      "seed": 4,
+      "byte_offset": 9024,
+      "hex": "2c2068616c662068",
+      "sha256": "f17ee648a1e518b7d9adbab6929b641d6bbb4c30e78229627a8f44482e54de46"
+    },
+    {
+      "n": 64,
+      "seed": 5,
+      "byte_offset": 9280,
+      "hex": "6173206120706170",
+      "sha256": "9c65b3001fc2ea44476d6a07846bab457470c5db96793dd4108df4361547798b"
+    },
+    {
+      "n": 64,
+      "seed": 6,
+      "byte_offset": 9536,
+      "hex": "6565207768657468",
+      "sha256": "8f65a1ee86c5390c299413e700d0273bf322518e6328551240f0ac8cd90d5a99"
+    },
+    {
+      "n": 64,
+      "seed": 7,
+      "byte_offset": 9792,
+      "hex": "656e647320686164",
+      "sha256": "aa73296b23430b970f6fee645675f88c1dc0dc6bc8c7575414c000ffca2b0fbf"
+    },
+    {
+      "n": 96,
+      "seed": 0,
+      "byte_offset": 8000,
+      "hex": "616d652075706f6e2061206c",
+      "sha256": "1bc7b059c0a84126817c9379ead7dd8556035f8eccb1c19fb965533f39538aff"
+    },
+    {
+      "n": 96,
+      "seed": 1,
+      "byte_offset": 8256,
+      "hex": "736167652c206e6f740d0a6d",
+      "sha256": "3696ac01377d46ece1e97707ceec5ed6a0546b360bf351a7c7d41400d043811f"
+    },
+    {
+      "n": 96,
+      "seed": 2,
+      "byte_offset": 8512,
+      "hex": "6520636f756c64206e6f7420",
+      "sha256": "70f53d2b9f7a02f8eb2ede5b633ec0fc1fdd1daa5ac55cd9868804fed160f869"
+    },
+    {
+      "n": 96,
+      "seed": 3,
+      "byte_offset": 8768,
+      "hex": "686f7720746f20626567696e",
+      "sha256": "5eb5d8d3b9a8fe07dd5a8a749fa5719d360752e16574fcedf2d9c34dadf89e37"
+    },
+    {
+      "n": 96,
+      "seed": 4,
+      "byte_offset": 9024,
+      "hex": "2c2068616c6620686f70696e",
+      "sha256": "045f0c665f8b6205fb47c884cb1902e91f58a845a8387b931339a206a6ce55e9"
+    },
+    {
+      "n": 96,
+      "seed": 5,
+      "byte_offset": 9280,
+      "hex": "617320612070617065720d0a",
+      "sha256": "077af4857a39e9f466db3bed9ea459010d6ba0552e28513fb97b32fa5cb25d23"
+    },
+    {
+      "n": 96,
+      "seed": 6,
+      "byte_offset": 9536,
+      "hex": "656520776865746865722069",
+      "sha256": "db115e170b6f3336f533a07c82f55e8cdece9f8cc744b723139d77841357b0c5"
+    },
+    {
+      "n": 96,
+      "seed": 7,
+      "byte_offset": 9792,
+      "hex": "656e64732068616420746175",
+      "sha256": "bf4397cf876faf7b393360f538597cd8bd9607ad93369f21856aa7e7829ba3f5"
+    },
+    {
+      "n": 128,
+      "seed": 0,
+      "byte_offset": 8000,
+      "hex": "616d652075706f6e2061206c6f772063",
+      "sha256": "015b114cd17917c022f0433707cfa79184433f8bb9db9bf6ec2711336828a4f2"
+    },
+    {
+      "n": 128,
+      "seed": 1,
+      "byte_offset": 8256,
+      "hex": "736167652c206e6f740d0a6d75636820",
+      "sha256": "87aaeb406e5529093571782c18161d4ce3c86fcd825c2db9e1b2bca09a3ab018"
+    },
+    {
+      "n": 128,
+      "seed": 2,
+      "byte_offset": 8512,
+      "hex": "6520636f756c64206e6f74206576656e",
+      "sha256": "f42a0aebe8a91915e96f50fd18218fbc3aaede3bcfb73b2f6bf9d6535203e189"
+    },
+    {
+      "n": 128,
+      "seed": 3,
+      "byte_offset": 8768,
+      "hex": "686f7720746f20626567696e2ee2809d",
+      "sha256": "bf655e4af5e25e0ab5cd8b7c4d0981c6e5fa82570671820be37a9707295be4c2"
+    },
+    {
+      "n": 128,
+      "seed": 4,
+      "byte_offset": 9024,
+      "hex": "2c2068616c6620686f70696e67207368",
+      "sha256": "f297bbf1052c6e5ce252f18fce86bb1116b11c9ffb686bfb76a2be88d2c0a783"
+    },
+    {
+      "n": 128,
+      "seed": 5,
+      "byte_offset": 9280,
+      "hex": "617320612070617065720d0a6c616265",
+      "sha256": "9d52477dcc607cf2be485b7522ba848643a2dcf9152eea850ddf6663fa66b116"
+    },
+    {
+      "n": 128,
+      "seed": 6,
+      "byte_offset": 9536,
+      "hex": "65652077686574686572206974e28099",
+      "sha256": "1670785d869b8d3f6ff404e1534e14574ce6b094f66654734fa9656d6e258a98"
+    },
+    {
+      "n": 128,
+      "seed": 7,
+      "byte_offset": 9792,
+      "hex": "656e6473206861642074617567687420",
+      "sha256": "21ba82e5c27e18d32b8df8f082474946af32ce88feb2d9c10fddf28952029f44"
+    }
+  ]
+}

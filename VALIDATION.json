@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "cases": 96,
+  "candidate_memberships_independently_checked": 372576,
+  "exact_recovery_both_arms": 96,
+  "all_prefix_counts_examples_parities_feedback_costs_checked": true,
+  "scope": "Exact two-deletion short-block fixtures only."
+}
