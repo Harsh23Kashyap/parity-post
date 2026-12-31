@@ -54,12 +54,24 @@ function render(){
   $('failure').setAttribute('aria-pressed',String(failure));$('seed').disabled=failure;
   diagram(row);model(row);
 }
-async function load(){
-  $('app').hidden=true;$('retry').hidden=true;$('load-status').textContent='Loading saved transcripts…';
+function resumeAfterRetry(retry) {
+  if (document.activeElement !== retry) return;
+  const title = document.querySelector('h1');
+  title.tabIndex = -1;
+  title.focus();
+}
+async function load(retrying = false) {
+  const retry = $('retry');
+  if (retry.getAttribute('aria-disabled') === 'true') return;
+  if (retrying) retry.setAttribute('aria-disabled', 'true');
+
+  $('app').hidden=true;if(!retrying) retry.hidden=true;$('load-status').textContent='Loading saved transcripts…';
   try{const response=await fetch('study.json',{cache:'no-store'});if(!response.ok)throw Error(`HTTP ${response.status}`);const parsed=await response.json();if(parsed.cases?.length!==96||!parsed.failure)throw Error('Incomplete saved evidence');data=parsed;
     $('family-table').innerHTML=Object.entries(data.summary.by_family).map(([name,v])=>`<tr><th>${name}</th><td>${v.cases}</td><td>${v.full_bits}</td><td>${v.adaptive_bits}</td><td>${v.mean_adaptive_rounds.toFixed(4)}</td></tr>`).join('');
     $('app').hidden=false;$('load-status').textContent='96 primary transcripts and one separate posthoc failure loaded.';try{$('note').value=localStorage.getItem('parity-post-note')||'';}catch{}render();
-  }catch(error){$('load-status').textContent=`Could not load the saved transcripts (${error.message}). Try again.`;$('retry').hidden=false;}
+  resumeAfterRetry(retry);retry.hidden=true;}catch(error){$('load-status').textContent=`Could not load the saved transcripts (${error.message}). Try again.`;$('retry').hidden=false;} finally {
+    retry.removeAttribute('aria-disabled');
+  }
 }
 document.addEventListener('click',event=>{
   const button=event.target.closest('button');if(!button)return;
@@ -70,7 +82,7 @@ document.addEventListener('click',event=>{
   if(button.id==='failure'){failure=true;choose();}
   if(button.id==='next'||button.id==='previous'){stop();step+=button.id==='next'?1:-1;render();}
   if(button.id==='reset'){stop();step=0;render();}
-  if(button.id==='retry')load();
+  if(button.id==='retry')load(true);
   if(button.id==='play'){
     if(timer){stop();return;}if(step===selected().adaptive.steps.length)step=0;
     if(matchMedia('(prefers-reduced-motion: reduce)').matches){step++;render();return;}
