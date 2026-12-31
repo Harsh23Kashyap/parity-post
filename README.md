@@ -1,5 +1,7 @@
 # Parity Post
 
+[Study website](https://harsh23kashyap.github.io/parity-post/)
+
 A short-block two-deletion recovery experiment related to [Improved Interactive Protocol for Synchronizing From Deletions](https://arxiv.org/abs/2512.06606v1), by Haolun (Michael) Ni, Lev Tauz, Ryan Gabrys and Lara Dolecek (2025).
 
 **Fewer bits can still mean more time.** Across 96 fixed fixtures, incremental parity uses 3,045 bits versus 4,656 for the full vector, including feedback. Both recover every block exactly. The incremental arm averages 3.875 exchanges instead of one. At 1 kbit/s and 50 ms RTT, the sequential-link model is slower on all 96 cases.
